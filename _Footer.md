@@ -15,4 +15,6 @@ Marcos | Pensa | marcospensa20@gmail.com | https://github.com/marcospensa20
 
 </div></b><!--EndFragment-->
 </body>
+[DER y Modelo Relacional.pdf](https://github.com/jorgelinasapp/ProyectoIntegrador1/files/11840869/DER.y.Modelo.Relacional.pdf)
+
 </html>
