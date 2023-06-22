@@ -10,7 +10,7 @@ Jorgelina | Sapp | jorgelinasapp@gmail.com | https://github.com/jorgelinasapp
 Angel | Villarreal Barroso | crangelvillarrealbarroso@gmail.com | https://github.com/Angelvill321
 Tomas Gustavo | Gribaudo | tggribaudo@gmail.com | https://github.com/tomasgribaudo
 Gustavo | Torres | betogus2009@gmail.com | https://github.com/betogus
-Mónica Valeria | Zapata | profemonicazapata@gmail.com | https://github.com/MonicaVZapata
+Mónica Valeria | Zapata | | 
 Leandro | Santiago | leandro.s.cba@gmail.com | https://github.com/leandros1793
 Marcos | Pensa | marcospensa20@gmail.com | https://github.com/marcospensa20
 
