@@ -3,7 +3,7 @@ Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales (TSDWAD)
 
 Trabajo Final Integrador
 
-### Modulo: Programador Cohorte 202
+### Modulo: Programador Cohorte 2023
 - Materias: 
     - Ética y Deontología Profesional
     - Bases de Datos
