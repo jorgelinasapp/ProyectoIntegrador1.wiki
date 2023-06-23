@@ -1,13 +1,13 @@
-# ProyectoIntegrador1
+# ProyectoIntegrador1 Comisión 3
 Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales (TSDWAD)
 
 Trabajo Final Integrador
 
-### Modulo: Programador
+### Modulo: Programador Cohorte 202
 - Materias: 
-    - Ética y Deontología profesional
-    - Bases de datos
-    - Introducción a la programación
+    - Ética y Deontología Profesional
+    - Bases de Datos
+    - Introducción a la Programación
 
 
 ---
