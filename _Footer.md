@@ -21,6 +21,8 @@ Trabajo Final Integrador
 | Jorgelina      | Sapp               | jorgelinasapp@gmail.com            | https://github.com/jorgelinasapp | JAS                |
 | Juan Pablo     | Suarez             | juanpa09y@gmail.com                | https://github.com/JuanPSuarez   | JPS                |
 | Gustavo        | Torres             | betogus2009@gmail.com              | https://github.com/betogus       | GOT                |
+[DER y Modelo Relacional.pdf](https://github.com/jorgelinasapp/ProyectoIntegrador1/files/11853441/DER.y.Modelo.Relacional.pdf)
+
 | Angel          | Villarreal Barroso | crangelvillarrealbarroso@gmail.com | https://github.com/Angelvill321  | AVB                |
 | Mónica Valeria | Zapata             | profemonicazapata@gmail.com        | https://github.com/MonicaVZapata | MVZ                |
 
