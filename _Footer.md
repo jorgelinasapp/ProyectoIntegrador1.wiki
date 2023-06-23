@@ -11,4 +11,6 @@
 | Gustavo        | Torres             | betogus2009@gmail.com              | https://github.com/betogus       | GOT                |
 | Angel          | Villarreal Barroso | crangelvillarrealbarroso@gmail.com | https://github.com/Angelvill321  | AVB                |
 | Mónica Valeria | Zapata             | profemonicazapata@gmail.com        | https://github.com/MonicaVZapata | MVZ                |
+
+
 [DIAGRAMA - MODELO RELACIONAL.pdf](https://github.com/jorgelinasapp/ProyectoIntegrador1/files/11842207/DIAGRAMA.-.MODELO.RELACIONAL.pdf)
