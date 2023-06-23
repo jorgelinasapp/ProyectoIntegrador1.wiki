@@ -2,6 +2,11 @@
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a8a16361-7fff-de4d-ed77-38199f470643"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+
+
+</div></b><!--EndFragment-->
+</body>
+[DER y Modelo Relacional.pdf](https://github.com/jorgelinasapp/ProyectoIntegrador1/files/11840869/DER.y.Modelo.Relacional.pdf)
 ---
 | Nombre         | Apellido           | Correo                             | Github                           | Nomenclatura Ramas |
 |----------------|--------------------|------------------------------------|----------------------------------|--------------------|
@@ -15,9 +20,5 @@
 | Gustavo        | Torres             | betogus2009@gmail.com              | https://github.com/betogus       | GOT                |
 | Angel          | Villarreal Barroso | crangelvillarrealbarroso@gmail.com | https://github.com/Angelvill321  | AVB                |
 | Mónica Valeria | Zapata             | profemonicazapata@gmail.com        | https://github.com/MonicaVZapata | MVZ                |
-
-</div></b><!--EndFragment-->
-</body>
-[DER y Modelo Relacional.pdf](https://github.com/jorgelinasapp/ProyectoIntegrador1/files/11840869/DER.y.Modelo.Relacional.pdf)
 
 </html>
